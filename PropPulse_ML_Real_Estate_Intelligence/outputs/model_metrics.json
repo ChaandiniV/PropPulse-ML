@@ -1,0 +1,35 @@
+{
+  "dataset": {
+    "clean_rows": 12000,
+    "train_rows": 9600,
+    "test_rows": 2400,
+    "features": 49
+  },
+  "price_model": {
+    "mae_aed": 310746.79,
+    "rmse_aed": 610821.73,
+    "r2": 0.919,
+    "mape_percent": 11.34
+  },
+  "quality_model": {
+    "accuracy": 0.9054,
+    "f1": 0.8787,
+    "roc_auc": 0.9741
+  },
+  "anomaly_detection": {
+    "isolation_forest_flags": 144,
+    "rule_based_flags": 64
+  },
+  "drift_monitoring": {
+    "size_sqft_psi": 0.005136,
+    "price_per_sqft_psi": 0.002509,
+    "days_online_psi": 0.005379
+  },
+  "data_quality": {
+    "initial_rows": 12180,
+    "duplicates_removed": 180,
+    "final_rows": 12000,
+    "missing_values_after_cleaning": 0,
+    "rule_based_price_anomalies": 64
+  }
+}
